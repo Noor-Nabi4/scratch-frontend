@@ -23,7 +23,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Local env files
-.env
 .env*.local
 
 # Vercel
@@ -37,7 +36,6 @@ next-env.d.ts
 # Keep tailwind.config.js but ignore generated files
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -128,3 +126,4 @@ temp/
 /test-results/
 /playwright-report/
 /playwright/.cache/
+config.bat
